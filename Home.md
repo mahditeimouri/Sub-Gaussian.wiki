@@ -1,5 +1,5 @@
 As a sub-class of multivariate $\alpha$-stable distributions, the elliptically contoured $\alpha$-stable or sub-Gaussian $\alpha$-stable (SGS) seemingly is simpler to evaluate and more tractable. The density function of SGS distribution has not closed form, but it characteristic function (chf) has closed form. Assuming that ${\boldsymbol{X}}=(X_1,\cdots,X_d)^{\top}$ follows SGS distribution, the chf of SGS distribution is given by, see \cite{nolan2013}:
-\begin{equation}\label{ch2}
+\begin{equation}\label{chf}
 \exp\bigl\{- i \langle {\boldsymbol{t}}, {\boldsymbol{X}}  \rangle\bigr\}=\exp\Bigl\{- \bigl( {{\boldsymbol{t}}}^{\top} \Sigma {\boldsymbol{t}} \bigr)^{\frac{\alpha}{2}} +i \langle {\boldsymbol{t}}, {\boldsymbol{\mu}} \rangle \Bigr\},
 \end{equation}
 where $\Sigma$ is a $d \times d$ positive definite dispersion matrix, ${\boldsymbol{\mu}}$ is the location parameter, and symbol $\langle . , .\rangle$ accounts for the inner product in $\mathbb{R}^{d}$. Each SGS distribution can be regarded as a Gaussian-Scale Mixture (GSM) model, see \cite[Proposition 2.5.2]{taqqu1994}. Let ${\boldsymbol{G}}$ follow a multivariate Gaussian distribution with covariance matrix $\Sigma$ and mean vector ${\bf{0}}$. We can write
